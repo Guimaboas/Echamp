@@ -51,12 +51,5 @@ hooks/
   useFavorites.ts
 ```
 
-## Observações importantes
-- Os seis campeonatos são os mesmos dados demonstrativos encontrados no site enviado.
-- O projeto web informa que login/área restrita ainda são demonstrativos e não há autenticação real. Por isso, esta versão mobile não simula um login funcional.
-- O arquivo `supabase-config.js` do site contém apenas campos de configuração vazios. Não foram fornecidas credenciais reais; portanto, o aplicativo usa os dados demonstrativos locais e não afirma estar conectado ao Supabase.
-- O número de WhatsApp e as regras de inscrição foram reaproveitados dos arquivos JavaScript do site.
-- Para adicionar integrantes, matrículas, imagens e capturas reais ao README, o grupo deve preencher os dados de identificação e executar o aplicativo para capturar telas.
-
-## Integrantes
-Preencher com os nomes, matrículas, links GitHub e divisão de tarefas do grupo.
+## Integrantes do grupo
+- Esdras Vieira, Guilherme Marcondes, Juliano Prianti, Kauã Henrique e Nicolas Faria
