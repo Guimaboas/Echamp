@@ -51,5 +51,9 @@ hooks/
   useFavorites.ts
 ```
 
-## Integrantes do grupo
-- Esdras Vieira, Guilherme Marcondes, Juliano Prianti, Kauã Henrique e Nicolas Faria
+## Integrantes do grupo - Nome | RGM
+- Esdras Marques 42763649
+- Guilherme Marcondes 43393454
+- Juliano Prianti 43726151
+- Kauã Henrique 43498922
+- Nicolas Faria 41980914
