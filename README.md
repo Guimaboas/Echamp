@@ -1,6 +1,6 @@
 # eChamp Mobile
-
-Aplicativo mobile do eChamp desenvolvido com React Native, Expo e Expo Router.
+- Veja a documentação do nosso grupo clicando [aqui](https://go.fliplink.me/view/884569A8-DCBF-4D2A-87AD-B1A88B038EB8).
+- Aplicativo mobile do eChamp desenvolvido com React Native, Expo e Expo Router.
 
 ## Funcionalidades
 - Tela inicial com apresentação da plataforma.
